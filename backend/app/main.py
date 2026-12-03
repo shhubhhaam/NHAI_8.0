@@ -1,6 +1,10 @@
 from fastapi import Depends, FastAPI, HTTPException
 from sqlalchemy.orm import Session
 
+from app.api.documents import router as documents_router
+from app.api.extraction import router as extraction_router
+from app.api.ingestion_status import router as ingestion_status_router
+from app.api.projects import router as projects_router
 from app.core.config import get_settings
 from app.database.session import check_db_connection, get_db
 
@@ -11,6 +15,11 @@ app = FastAPI(
     version="0.1.0",
     debug=settings.debug,
 )
+
+app.include_router(projects_router)
+app.include_router(documents_router)
+app.include_router(extraction_router)
+app.include_router(ingestion_status_router)
 
 
 @app.get("/health", tags=["system"])
