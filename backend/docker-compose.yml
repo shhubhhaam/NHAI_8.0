@@ -1,0 +1,23 @@
+services:
+  postgres:
+    image: imresamu/postgis:16-3.4
+    container_name: nhai_dpr_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: nhai
+      POSTGRES_PASSWORD: nhai_dev_password
+      POSTGRES_DB: nhai_dpr
+    ports:
+      - "5432:5432"
+    volumes:
+      - nhai_pgdata:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7-alpine
+    container_name: nhai_dpr_redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+
+volumes:
+  nhai_pgdata:

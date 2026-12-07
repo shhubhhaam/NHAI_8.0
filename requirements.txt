@@ -1,0 +1,56 @@
+
+# ==============================
+# NHAI DPR Review Automation
+# Backend Dependencies
+# ==============================
+
+# Backend API
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+
+# Database
+sqlalchemy
+psycopg[binary]
+alembic
+pgvector
+geoalchemy2
+
+# PDF Processing
+pymupdf
+pdfplumber
+
+# Excel and Data Processing
+openpyxl
+pandas
+
+# Validation and Normalization
+pint
+python-dateutil
+rapidfuzz
+
+# Background Processing
+celery
+redis
+
+# OCR
+pytesseract
+Pillow
+
+# Embeddings
+sentence-transformers
+transformers
+torch
+
+# Geospatial Processing
+geopandas
+shapely
+pyproj
+lxml
+
+# Utilities
+python-dotenv
+httpx
+tenacity

@@ -1,0 +1,135 @@
+{
+  "planHash": "dae21b7af6627a1dfc4458a73177645f64df375a3276accacb3a257dceddd1d9",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-05T17:11:43.0797405Z",
+  "retryCount": 0,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 25900,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "production-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E nhai-dpr-review-ui@0.1.0 build\r\n\u003E next build\r\n\r\n   \u25B2 Next.js 15.5.29\r\n\r\n   Creating an optimized production build ...\r\n \u2713 Compiled successfully in 4.5s\r\n   Linting and checking validity of types ...\r\n   Collecting page data ...\r\n   Generating static pages (0/4) ...\r\n   Generating static pages (1/4) \r\n   Generating static pages (2/4) \r\n   Generating static pages (3/4) \r\n \u2713 Generating static pages (4/4)\r\n   Finalizing page optimization ...\r\n   Collecting build traces ...\r\n\r\nRoute (app)                                 Size  First Load JS\r\n\u250C \u25CB /                                    15.4 kB         118 kB\r\n\u2514 \u25CB /_not-found                            995 B         104 kB\r\n\u002B First Load JS shared by all             103 kB\r\n  \u251C chunks/255-73938ce8a8eac1ad.js       46.6 kB\r\n  \u251C chunks/4bd1b696-c023c6e3521b1417.js  54.2 kB\r\n  \u2514 other shared chunks (total)          1.96 kB\r\n\r\n\r\n\u25CB  (Static)  prerendered as static content\r\n\r\n",
+        "durationMs": 28202
+      },
+      {
+        "name": "typescript-check",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "",
+        "durationMs": 4979
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E nhai-dpr-review-ui@0.1.0 test\r\n\u003E vitest run\r\n\r\n\r\n RUN  v5.1.2 D:/NHAI_8.0/Project/frontend\r\n\r\n\r\n Test Files  1 passed (1)\r\n      Tests  3 passed (3)\r\n   Start at  22:41:35\r\n   Duration  576ms (transform 60%, import 26%, tests 10%, worker 4%)\r\n\r\n",
+        "durationMs": 2097,
+        "testResults": {
+          "testFramework": "vitest",
+          "runnerDetectedFrom": "package_json",
+          "testsTotal": 3,
+          "testsPassed": 3,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": false
+        }
+      },
+      {
+        "name": "home-page-responds",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022en\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/_next/static/css/app/layout.css?v=1796490702650\u0022 data-precedence=\u0022next_static/css/app/layout.css\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022script\u0022 fetchPriority=\u0022low\u0022 href=\u0022/_next/static/chunks/webpack.js?v=1796490702650\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/main-app.js?v=1796490702650\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/app-pages-internals.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/app/page.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Ctitle\u003ENHAI DPR Review Workspace\u003C/title\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022Document management, human review, and verification for NHAI DPR submissions.\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/polyfills.js\u0022 noModule=\u0022\u0022\u003E\u003C/script\u003E\u003C/head\u003E\u003Cbody\u003E\u003Cdiv hidden=\u0022\u0022\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/div\u003E\u003Cdiv class=\u0022app-shell\u0022\u003E\u003Caside class=\u0022sidebar\u0022\u003E\u003Cdiv class=\u0022brand\u0022\u003E\u003Cdiv class=\u0022brand-mark\u0022\u003ENH\u003C/div\u003E\u003Cdiv class=\u0022brand-copy\u0022\u003E\u003Cstrong\u003ENHAI DPR\u003C/strong\u003E\u003Cspan\u003EReview workspace\u003C/span\u003E\u003C/div\u003E\u003Cbutton class=\u0022icon-button sidebar-toggle\u0022 aria-label=\u0022Collapse navigation\u0022 title=\u0022Collapse navigation\u0022\u003E\u003Csvg aria-hidden=\u0022true\u0022 class=\u0022icon\u0022 viewBox=\u00220 0 24 24\u0022 fill=\u0022none\u0022 stroke=\u0022currentColor\u0022 stroke-width=\u00221.7\u0022 stroke-linecap=\u0022round\u0022 stroke-linejoin=\u0022round\u0022\u003E\u003Cpath d=\u0022M4 6h16 M4 12h16 M4 18h16\u0022\u003E\u003C/path\u003E\u003C/svg\u003E\u003C/button\u003E\u003C/div\u003E\u003Cdiv class=\u0022sidebar-section-label\u0022\u003EWORKSPACE\u003C/div\u003E\u003Cnav class=\u0022main-nav\u0022 aria-label=\u0022Main navigation\u0022\u003E\u003Cbutton class=\u0022nav-item nav-item-active\u0022\u003E\u003Csvg aria-hidden=\u0022true\u0022 class=\u0022icon\u0022 viewBox=\u00220 0 24 24\u0022 fill=\u0022none\u0022 stroke=\u0022currentColor\u0022 stroke-width=\u00221.7\u0022 stroke-linecap=\u0022round\u0022 stroke-linejoin=\u0022round\u0022\u003E\u003Cpath d=\u0022M3 3h7v7H3z M14 3h7v7h-7z M14 14h7v7h-7z M3 14h7v7H3z\u0022\u003E\u003C/path\u003E\u003C/svg\u003E\u003Cspan\u003EOverview\u003C/span\u003E\u003C/button\u003E\u003Cbutton class=\u0022nav-item\u0022\u003E\u003Csvg aria-hidden=\u0022true\u0022 class=\u0022icon\u0022 viewBox=\u00220 0 24 24\u0022 fill=\u0022none\u0022 stroke=\u0022currentColor\u0022 stroke-width=\u00221.7\u0022 stroke-linecap=\u0022round\u0022 stroke-linejoin=\u0022round\u0022\u003E\u003Cpath d=\u0022M3 7h18v13H3z M3 7l2-4h6l2 4 M13 11h4\u0022\u003E\u003C/path\u003E\u003C/svg\u003E\u003Cspan\u003EProjects \u0026amp; submissions\u003C/span\u003E\u003C/button\u003E\u003Cbutton class=\u0022nav-item\u0022\u003E\u003Csvg aria-hidden=\u0022true\u0022 class=\u0022icon\u0022 viewBox=\u00220 0 24 24\u0022 fill=\u0022none\u0022 stroke=\u0022currentColor\u0022 stroke-width=\u00221.7\u0022 stroke-linecap=\u0022round\u0022 stroke-linejoin=\u0022round\u0022\u003E\u003Cpath d=\u0022M6 3h8l4 4v14H6z M14 3v5h5 M9 13h6 M9 17h6\u0022\u003E\u003C/path\u003E\u003C/svg\u003E\u003Cspan\u003EDocument register\u003C/span\u003E\u003C/button\u003E\u003Cbutton class=\u0022nav-item\u0022\u003E\u003Csvg aria-hidden=\u0022true\u0022 class=\u0022icon\u0022 viewBox=\u00220 0 24 24\u0022 fill=\u0022none\u0022 stroke=\u0022currentColor\u0022 stroke-width=\u00221.7\u0022 stroke-linecap=\u0022round\u0022 stroke-linejoin=\u0022round\u0022\u003E\u003Cpath d=\u0022M4 5h16 M4 10h10 M4 15h8 M16 15l2 2 4-5\u0022\u003E\u003C/path\u003E\u003C/svg\u003E\u003Cspan\u003EReview queue\u003C/span\u003E\u003C/button\u003E\u003Cbutton class=\u0022nav-item\u0022\u003E\u003Csvg aria-hidden=\u0022true\u0022 class=\u0022icon\u0022 viewBox=\u00220 0 24 24\u0022 fill=\u0022none\u0022 stroke=\u0022currentColor\u0022 stroke-width=\u00221.7\u0022 stroke-linecap=\u0022round\u0022 stroke-linejoin=\u0022round\u0022\u003E\u003Cpath d=\u0022M12 3l8 3v5c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z M8.5 11.5l2.2 2.2 4.8-5\u0022\u003E\u003C/path\u003E\u003C/svg\u003E\u003Cspan\u003EDPR verification\u003C/span\u003E\u003C/button\u003E\u003Cbutton class=\u0022nav-item\u0022\u003E\u003Csvg aria-hidden=\u0022true\u0022 class=\u0022icon\u0022 viewBox=\u00220 0 24 24\u0022 fill=\u0022none\u0022 stroke=\u0022currentColor\u0022 stroke-width=\u00221.7\u0022 stroke-linecap=\u0022round\u0022 stroke-linejoin=\u0022round\u0022\u003E\u003Cpath d=\u0022M12 15V3 M7 8l5-5 5 5 M4 14v6h16v-6\u0022\u003E\u003C/path\u003E\u003C/svg\u003E\u003Cspan\u003EPublish \u0026amp; index\u003C/span\u003E\u003C/button\u003E\u003C/nav\u003E\u003Cdiv class=\u0022sidebar-context\u0022\u003E\u003Cspan class=\u0022connection-dot \u0022\u003E\u003C/span\u003E\u003Cdiv\u003E\u003Cstrong\u003EConnecting\u003C/strong\u003E\u003Cspan\u003Ehttp://127.0.0.1:8000\u003C/span\u003E\u003C/div\u003E\u003C/div\u003E\u003Cdiv class=\u0022profile-block\u0022\u003E\u003Cdiv class=\u0022profile-avatar\u0022\u003E?\u003C/div\u003E\u003Cdiv class=\u0022profile-copy\u0022\u003E\u003Cstrong\u003EReviewer not set\u003C/strong\u003E\u003Cspan\u003EReviewer identity\u003C/span\u003E\u003C/div\u003E\u003C/div\u003E\u003C/aside\u003E\u003Cdiv class=\u0022workspace\u0022\u003E\u003Cheader class=\u0022topbar\u0022\u003E\u003Cdiv class=\u0022topbar-title\u0022\u003E\u003Cdiv class=\u0022breadcrumbs\u0022\u003EWorkspace \u003Csvg aria-hidden=\u0022true\u0022 class=\u0022icon\u0022 viewBox=\u00220 0 24 24\u0022 fill=\u0022none\u0022 stroke=\u0022currentColor\u0022 stroke-width=\u00221.7\u0022 stroke-linecap=\u0022round\u0022 stroke-linejoin=\u0022round\u0022\u003E\u003Cpath d=\u0022M9 18l6-6-6-6\u0022\u003E\u003C/path\u003E\u003C/svg\u003E \u003C!-- --\u003EOverview\u003C/div\u003E\u003Ch1\u003EOverview\u003C/h1\u003E\u003C/div\u003E\u003Cdiv class=\u0022topbar-tools\u0022\u003E\u003Clabel class=\u0022top-search\u0022\u003E\u003Cspan class=\u0022search-icon\u0022 aria-hidden=\u0022true\u0022\u003E\u2315\u003C/span\u003E\u003Cinput placeholder=\u0022Search documents in submission\u0022 aria-label=\u0022Search documents in a\n\u2026[truncated]",
+        "durationMs": 6570
+      }
+    ],
+    "executions": [
+      {
+        "source": "setup[0]",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "ci"
+        ],
+        "cwd": "D:\\NHAI_8.0\\Project\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "production-build",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "D:\\NHAI_8.0\\Project\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "typescript-check",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npx.CMD",
+        "args": [
+          "tsc",
+          "--noEmit"
+        ],
+        "cwd": "D:\\NHAI_8.0\\Project\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "test"
+        ],
+        "cwd": "D:\\NHAI_8.0\\Project\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "home-page-responds",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "dev",
+          "--",
+          "--hostname",
+          "127.0.0.1"
+        ],
+        "cwd": "D:\\NHAI_8.0\\Project\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      }
+    ]
+  }
+}
